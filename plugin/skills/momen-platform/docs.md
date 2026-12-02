@@ -16,6 +16,9 @@ Format: - {relative_path}: {page_title}
   - /changelog/year-2026: 2026 Changelog
 * /docs
   - /docs: Introduction
+  - /docs/account: Account
+  - /docs/account/commission_rule: Promoter Program
+  - /docs/account/my_assets: My Assets
   - /docs/actions: Action
   - /docs/actions/concept/interaction_model: Interaction Model
   - /docs/actions/guide/ai_integration: Build AI Agents
@@ -42,16 +45,14 @@ Format: - {relative_path}: {page_title}
   - /docs/actions/reference/system: System
   - /docs/actions/reference/trigger_list: Triggers
   - /docs/actions/reference/user_event_collection: User Actions
-  - /docs/billing: Billing
-  - /docs/billing/commission_rule: Promoter Program
-  - /docs/billing/my_wallet: My Wallet
-  - /docs/billing/resource_management: Manage Project Resources
-  - /docs/billing/upgrade_plan: Upgrade a Project
   - /docs/build_with_ai: Build with AI
-  - /docs/build_with_ai/ai_copilot: Build with AI Copilot
+  - /docs/build_with_ai/agent_files: Memory and agent files
+  - /docs/build_with_ai/ai_copilot: What AI Copilot builds
   - /docs/build_with_ai/bring_your_own_agent: Bring your own AI coding tool
-  - /docs/build_with_ai/reading_what_ai_built: Read what AI built
-  - /docs/build_with_ai/taking_over: Take over at any point
+  - /docs/build_with_ai/methodology: Plan and describe your app
+  - /docs/build_with_ai/reading_what_ai_built: Inspect and take over
+  - /docs/build_with_ai/using_ai_copilot: Using AI Copilot
+  - /docs/build_with_ai/verify: Verify against the live app
   - /docs/code: Extend with Code
   - /docs/code/code_component: Build Code Components
   - /docs/code/headless: Headless · Momen BaaS
@@ -74,7 +75,7 @@ Format: - {relative_path}: {page_title}
   - /docs/data/reference/data_types: Data Types
   - /docs/data/reference/empty_values: Empty Values
   - /docs/data/reference/formula_dictionary: Formula Reference
-  - /docs/design: Build UI
+  - /docs/design: Design
   - /docs/design/concept/layout_concepts: Layout System
   - /docs/design/concept/ui_organization_model: UI Organization
   - /docs/design/guide/studio_basics: Build Your First Page
@@ -104,11 +105,13 @@ Format: - {relative_path}: {page_title}
   - /docs/projects: Projects
   - /docs/projects/collaboration: Project Collaboration
   - /docs/projects/lifecycle: Project Management
+  - /docs/projects/resource_management: Manage Project Resources
+  - /docs/projects/upgrade_plan: Upgrade a Project
+  - /docs/projects/version_history: Version History
   - /docs/start/editor_overview: Editor Overview
   - /docs/start/glossary: The Glossary
-  - /docs/start/hello_world: 5-Minute Tutorial: To-Do List
-  - /docs/start/mental_models: Mental Models
-  - /docs/start/methodology: Methodology
+  - /docs/start/hello_world: Quick Start: Build Your First App from One Sentence
+  - /docs/start/mental_models: Mental Model
 * /templates
   - /templates: Template Center
   - /templates/content/blog_template_tutorial: Blog Template Guide
@@ -137,6 +140,7 @@ Format: - {relative_path}: {page_title}
   - /tutorial/ai_applications/ai_summarizer_and_translator: How to Build an AI Summarizer & Translator
   - /tutorial/automations/auto_downgrade_membership: Automatic Membership Downgrade
   - /tutorial/automations/order_status_auto_updater: Order Status Auto Updater
+  - /tutorial/feature_modules/airtable_google_sheets_integration: How to Connect Airtable and Google Sheets with AI Copilot
   - /tutorial/feature_modules/cms_mvp: CMS (MVP Version)
   - /tutorial/feature_modules/daily_claim_limits: Daily Claim Limits (Two Approaches)
   - /tutorial/feature_modules/daily_claim_limits/state_counter: Daily Claim Limit (State Counter)
@@ -152,6 +156,7 @@ Format: - {relative_path}: {page_title}
   - /tutorial/feature_modules/password_strength_validation: How to Implement Password Strength Validation
   - /tutorial/feature_modules/role_based_content_gating: How to Gate Content by User Role
   - /tutorial/feature_modules/web_verification_code_countdown: Verification code Countdown Timer
+  - /tutorial/integrations/api_response_status_branching: Handle API Errors by Response Status in Actionflows
 
 ### Guidelines
 1. When the user asks "how-to" questions, or requests guides, call docs.search first.
@@ -164,8 +169,8 @@ Format: - {relative_path}: {page_title}
 Read-only — no schema session needed.
 
 ```bash
-npx -y momen-mcp@2.8.8 docs search --query "how to configure stripe payments"
-npx -y momen-mcp@2.8.8 docs get-page --path "/03_data/01_database_basics"
+npx -y momen-mcp@2.8.9 docs search --query "how to configure stripe payments"
+npx -y momen-mcp@2.8.9 docs get-page --path "/03_data/01_database_basics"
 ```
 
 `docs search` returns `{ path, title, url }` ranked by relevance; `url` is a public HTTPS link you can cite. Pass a returned `path` to `docs get-page` to read the full markdown. Search before answering how-to questions, and ground every claim in the retrieved page.
