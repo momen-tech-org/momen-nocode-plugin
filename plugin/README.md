@@ -1,7 +1,7 @@
 # momen-nocode — Claude Code, Codex & Cursor plugin
 
-Generated — do not edit by hand. Skill content comes from `build_scripts/gen-skills.mjs`.
-Regenerate with `node build_scripts/gen-skills.mjs`.
+Generated — do not edit by hand. Skill content comes from `shell/build/gen-skills.mjs`.
+Regenerate with `node shell/build/gen-skills.mjs`.
 
 The `momen-platform` skill orients Claude Code, Codex, or Cursor on building Momen projects.
 The same bundle ships three
