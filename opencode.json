@@ -6,7 +6,7 @@
       "command": [
         "npx",
         "-y",
-        "momen-mcp@2.9.2",
+        "momen-mcp@2.9.3",
         "mcp"
       ],
       "enabled": true
